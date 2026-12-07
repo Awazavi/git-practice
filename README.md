@@ -1,1 +1,1 @@
-# git-practice
+Логин: Awazavi, Запуск: python app.py# git-practice
